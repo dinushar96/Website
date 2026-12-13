@@ -107,13 +107,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--warm); outline-
 .service li { padding: 9px 0; border-top: 1px solid var(--line); }
 .team-note { margin-top: 24px; color: var(--muted); }
 
-/* 8. Work (vertical reels) */
-.reels { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 32px; }
-.reel { margin: 0; }
-.reel video { width: 100%; aspect-ratio: 9/16; object-fit: cover; border-radius: 16px; background: var(--bg2); }
-.reel figcaption { margin-top: 10px; }
-.reel figcaption span { display: block; color: var(--muted); font-size: 14px; }
-
 /* 9. Studio Ceylon band */
 .studio { background: #0b0c0a; border-block: 1px solid var(--line); }
 .studio-inner { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 48px; align-items: center; }
