@@ -1,0 +1,153 @@
+/* =========================================================
+   Dinusha Dhananjaya – main stylesheet
+   Colours come from his video style:
+   warm highlights, teal shadows, muted olive greens.
+   ========================================================= */
+
+/* 1. Colours and fonts in one place (CSS variables) */
+:root {
+  color-scheme: dark;
+  --bg: #11130f;        /* deep olive-black background */
+  --bg2: #1a1e17;       /* slightly lighter olive for bands */
+  --ink: #ece4d6;       /* warm off-white text */
+  --muted: #a9a593;     /* soft grey-olive text */
+  --warm: #e9b98c;      /* warm highlight (sunlight) */
+  --teal: #4f9a94;      /* teal shadow colour (buttons) */
+  --line: #2c3227;      /* thin lines */
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: "Inter", system-ui, sans-serif;
+}
+
+/* 2. Basic reset */
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.65 var(--sans);
+  overflow-x: clip;
+}
+img, video { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.05; margin: 0 0 .5em; }
+h2 { font-size: clamp(32px, 5vw, 48px); }
+h3 { font-size: 26px; }
+em { color: var(--warm); font-style: italic; font-weight: 500; }
+p { max-width: 62ch; }
+
+/* Content width helper */
+.wrap { width: min(1200px, 100% - 40px); margin-inline: auto; }
+section { padding-block: clamp(64px, 10vw, 120px); }
+.muted { color: var(--muted); }
+.lead { font-size: 18px; color: var(--ink); }
+.small { font-size: 14px; color: var(--muted); }
+
+/* 3. Buttons */
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  min-height: 44px;
+  border-radius: 999px;
+  background: var(--teal);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: transform .2s, background .2s;
+}
+.btn:hover { background: #5fb0a9; transform: translateY(-2px); }
+.btn.ghost { background: transparent; border: 1px solid var(--warm); color: var(--warm); }
+.btn.small { padding: 8px 16px; min-height: 0; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--warm); outline-offset: 3px; }
+
+/* 4. Top menu */
+.nav {
+  position: fixed; inset: 0 0 auto 0; z-index: 10;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 20px;
+  background: linear-gradient(#11130fee, #11130f00);
+}
+.logo { font-family: var(--serif); font-size: 22px; text-decoration: none; }
+.nav nav { display: flex; gap: 22px; align-items: center; }
+.nav nav a { text-decoration: none; font-size: 15px; }
+.nav nav a:not(.btn):hover { color: var(--warm); }
+.menu-btn { display: none; background: none; border: 1px solid var(--line); color: var(--ink); border-radius: 999px; padding: 8px 16px; font: inherit; }
+
+/* 5. Hero (first screen) */
+.hero { position: relative; min-height: 100svh; display: flex; align-items: flex-end; padding: 0; overflow: hidden; }
+.hero-img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  /* "cinematic grade": warmer, softer contrast */
+  filter: sepia(.18) saturate(.85) contrast(.95) brightness(.75);
+}
+.hero::after { /* dark fade at the bottom so text is easy to read */
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(to top, var(--bg) 5%, #11130f99 40%, transparent 75%),
+              radial-gradient(ellipse at center, transparent 50%, #0008 100%);
+}
+.hero-text { position: relative; z-index: 1; width: min(1200px, 100% - 40px); margin: 0 auto 10vh; }
+.hero h1 { font-size: clamp(40px, 7vw, 76px); font-weight: 500; }
+.kicker { color: var(--warm); font-size: 15px; margin-bottom: 14px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+
+/* 6. About */
+.about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.about img { border-radius: 18px; aspect-ratio: 4/5; object-fit: cover; filter: sepia(.12) saturate(.9); }
+.facts { list-style: none; padding: 0; margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 28px; }
+.facts li { color: var(--muted); font-size: 14px; }
+.facts b { display: block; font-family: var(--serif); font-size: 34px; color: var(--warm); font-weight: 600; }
+
+/* 7. Services */
+.services { background: var(--bg2); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 32px; }
+.service { padding: 26px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg); }
+.service h3 { color: var(--warm); }
+.service p { color: var(--muted); margin: 0 0 16px; }
+.service ul { margin: 0; padding: 0; list-style: none; }
+.service li { padding: 9px 0; border-top: 1px solid var(--line); }
+.team-note { margin-top: 24px; color: var(--muted); }
+
+/* 8. Work (vertical reels) */
+.reels { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 32px; }
+.reel { margin: 0; }
+.reel video { width: 100%; aspect-ratio: 9/16; object-fit: cover; border-radius: 16px; background: var(--bg2); }
+.reel figcaption { margin-top: 10px; }
+.reel figcaption span { display: block; color: var(--muted); font-size: 14px; }
+
+/* 9. Studio Ceylon band */
+.studio { background: #0b0c0a; border-block: 1px solid var(--line); }
+.studio-inner { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+.sc-logo { width: min(360px, 80%); margin-bottom: 24px; }
+.sc-video { width: min(300px, 100%); aspect-ratio: 9/16; object-fit: cover; border-radius: 16px; justify-self: center; }
+
+/* 10. Contact */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 32px; }
+.card { padding: 30px; border-radius: 18px; background: var(--bg2); border: 1px solid var(--line); }
+.card p { color: var(--muted); }
+
+/* 11. Footer */
+footer { border-top: 1px solid var(--line); padding-block: 28px; }
+.foot { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; color: var(--muted); font-size: 14px; }
+.socials { display: flex; flex-wrap: wrap; gap: 18px; }
+.socials a { text-decoration: none; }
+.socials a:hover { color: var(--warm); }
+
+/* 12. Fade-in animation when sections appear */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s, transform .8s; }
+.reveal.show { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* 13. Phone screens */
+@media (max-width: 760px) {
+  .menu-btn { display: block; }
+  .nav nav {
+    display: none; position: absolute; top: 64px; right: 16px;
+    flex-direction: column; align-items: flex-start; gap: 14px;
+    padding: 20px; background: var(--bg2); border: 1px solid var(--line); border-radius: 14px;
+  }
+  .nav nav.open { display: flex; }
+  .about, .studio-inner { grid-template-columns: 1fr; }
+}
