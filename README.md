@@ -8,6 +8,7 @@ My personal website. Plain HTML, CSS and JavaScript. No build tools.
 - `js/main.js` – services list, mobile menu, video play
 - `assets/img/` – photos and logo
 - `assets/video/` – Studio Ceylon logo reel
+- Change the 4 points or the service cards: edit the lists at the top of `js/main.js`
 
 ## How to change things
 - Change text: edit `index.html`

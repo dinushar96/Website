@@ -1,59 +1,78 @@
 // =========================================================
-// Dinusha Dhananjaya – main JavaScript
+// Dinusha Dhananjaya – main JavaScript (version 2)
 // =========================================================
 {
-  // 1. SERVICES – edit this list to change the cards on the page
-  const services = [
-    { title: "Video & motion", text: "Stories that move people.",
-      items: ["Video editing", "Motion graphics", "Filming & photography", "Reels, Shorts & YouTube videos"] },
-    { title: "Design & content", text: "A brand that looks professional everywhere.",
-      items: ["Graphic design & logos", "Social media content", "Digital content creation", "Social media management"] },
-    { title: "Growth & AI", text: "Smart tools to grow your business online.",
-      items: ["Marketing", "AI content & tools", "Automation", "Business growth support"] },
+  // 1. FEATURES – the 4 short points under the big photo
+  //    "icon" is a small SVG drawing (path data)
+  const features = [
+    { title: "5+ years experience", text: "Video, motion and design work since 2020.",
+      icon: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>' },
+    { title: "A small creative team", text: "Trusted friends help on bigger projects.",
+      icon: '<circle cx="9" cy="9" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 19c1-3.5 3.5-5 6-5s5 1.5 6 5M15 15c2.5 0 4.5 1.3 5.5 4"/>' },
+    { title: "Video to AI", text: "Editing, design, content, AI and automation.",
+      icon: '<rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/>' },
+    { title: "Work online, worldwide", text: "Email me or hire me safely on Upwork.",
+      icon: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>' },
   ];
 
-  // 2. Put the services into the page
-  document.getElementById("serviceList").innerHTML = services.map(s => `
-    <div class="service reveal">
-      <h3>${s.title}</h3>
-      <p>${s.text}</p>
-      <ul>${s.items.map(i => `<li>${i}</li>`).join("")}</ul>
+  // 2. SERVICES – each tall card: picture, title, short text
+  const services = [
+    { img: "assets/img/road.jpg", title: "Video editing", text: "Reels, Shorts, YouTube and ads" },
+    { img: "assets/img/cap.jpg", title: "Motion graphics", text: "Animated logos, titles, explainers" },
+    { img: "assets/img/design.jpg", title: "Graphic design", text: "Logos, brand identity, posts" },
+    { img: "assets/img/waterfall.jpg", title: "Filming & photography", text: "Travel, events, products, people" },
+    { img: "assets/img/train.jpg", title: "Social media & AI", text: "Content, management, marketing, automation" },
+  ];
+
+  // 3. Put the lists into the page
+  document.getElementById("featureList").innerHTML = features.map(f => `
+    <div class="feature">
+      <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">${f.icon}</svg>
+      <div><h3>${f.title}</h3><p>${f.text}</p></div>
     </div>`).join("");
 
+  document.getElementById("serviceCards").innerHTML = services.map(s => `
+    <article class="card reveal">
+      <img src="${s.img}" alt="" loading="lazy">
+      <div><h3>${s.title}</h3><p>${s.text}</p></div>
+    </article>`).join("");
 
-  // 3. Mobile menu open / close
+  document.getElementById("footServices").innerHTML = services.map(s => `<span>${s.title}</span>`).join("");
+
+  // 4. Mobile menu open / close
   const menuBtn = document.getElementById("menuBtn");
   const menu = document.getElementById("menu");
   menuBtn.addEventListener("click", () => {
     const open = menu.classList.toggle("open");
     menuBtn.setAttribute("aria-expanded", open);
   });
-  menu.addEventListener("click", e => {
-    if (e.target.tagName === "A") menu.classList.remove("open");
-  });
+  menu.addEventListener("click", e => { if (e.target.tagName === "A") menu.classList.remove("open"); });
 
-  // 4. Play videos only when they are on screen (saves data and battery)
-  const videoWatcher = new IntersectionObserver(entries => {
+  // 5. Dark menu background after you scroll down a little
+  const nav = document.getElementById("nav");
+  const onScroll = () => nav.classList.toggle("scrolled", window.scrollY > 40);
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  // 6. Underline the menu link of the section you are looking at
+  const links = [...menu.querySelectorAll("a:not(.btn)")];
+  const sectionWatcher = new IntersectionObserver(entries => {
     entries.forEach(entry => {
-      const v = entry.target;
-      if (entry.isIntersecting) v.play().catch(() => {});
-      else v.pause();
+      if (!entry.isIntersecting) return;
+      links.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id));
     });
-  }, { threshold: 0.4 });
-  document.querySelectorAll("video").forEach(v => videoWatcher.observe(v));
+  }, { rootMargin: "-45% 0px -50% 0px" });
+  document.querySelectorAll("section[id]").forEach(s => sectionWatcher.observe(s));
 
-  // 5. Fade sections in when you scroll to them
-  document.querySelectorAll("section h2, .about img, .card").forEach(el => el.classList.add("reveal"));
+  // 7. Fade things in when you scroll to them
+  document.querySelectorAll("section h2, .about img, .studio-media").forEach(el => el.classList.add("reveal"));
   const revealWatcher = new IntersectionObserver(entries => {
     entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("show");
-        revealWatcher.unobserve(entry.target);
-      }
+      if (entry.isIntersecting) { entry.target.classList.add("show"); revealWatcher.unobserve(entry.target); }
     });
   }, { threshold: 0.15 });
   document.querySelectorAll(".reveal").forEach(el => revealWatcher.observe(el));
 
-  // 6. Current year in the footer
+  // 8. Current year in the footer
   document.getElementById("year").textContent = new Date().getFullYear();
 }
