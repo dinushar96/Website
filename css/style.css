@@ -95,15 +95,15 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--tan); outline-o
 .hero h1 .script { font-size: 1.25em; }
 .hero .lead { color: #eee5da; max-width: 44ch; }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
-.hero-photo { position: relative; width: min(430px, 100%); justify-self: center; }
+.hero-photo { position: relative; width: min(370px, 100%); justify-self: center; margin-top: 30px; }
 .hero-photo img {
   position: relative; z-index: 1; width: 100%;
   /* two shadows: a soft dark one and a warm gold glow */
   filter: drop-shadow(0 24px 30px #000c) drop-shadow(-18px 0 40px #b8875e40);
 }
 .ring { /* thin gold circle behind the photo */
-  position: absolute; top: -6%; left: 50%; transform: translateX(-50%);
-  width: 96%; aspect-ratio: 1; border-radius: 50%;
+  position: absolute; top: -4%; left: 50%; transform: translateX(-50%);
+  width: 110%; aspect-ratio: 1; border-radius: 50%;
   border: 1px solid #b8875e88; background: radial-gradient(circle, #b8875e33, transparent 65%);
 }
 .badge {
@@ -113,8 +113,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--tan); outline-o
   animation: float 5s ease-in-out infinite;
 }
 .badge b { font-family: var(--serif); font-size: 30px; color: var(--tan); font-weight: 600; }
-.b1 { left: -16%; top: 34%; box-shadow: 0 14px 30px #0009; }
-.b2 { right: -14%; bottom: 22%; animation-delay: -2.5s; box-shadow: 0 14px 30px #0009; }
+.b1 { left: -22%; top: 38%; box-shadow: 0 14px 30px #0009; }
+.b2 { right: -16%; bottom: 26%; animation-delay: -2.5s; box-shadow: 0 14px 30px #0009; }
 .dot { width: 9px; height: 9px; border-radius: 50%; background: #6fcf8a; box-shadow: 0 0 0 4px #6fcf8a33; }
 @keyframes float { 50% { transform: translateY(-10px); } }
 .side-social { position: absolute; z-index: 2; right: 22px; top: 50%; transform: translateY(-50%); writing-mode: vertical-rl; display: flex; gap: 26px; font-size: 12px; }
@@ -213,7 +213,7 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
   .about-grid, .studio-grid, .cta-grid, .foot-grid { grid-template-columns: minmax(0, 1fr); }
   .hero-inner { grid-template-columns: minmax(0, 1fr); }
   .hero-text { padding-bottom: 10px; }
-  .hero-photo { width: min(300px, 74%); }
+  .hero-photo { width: min(250px, 64%); }
   .b1 { left: -10%; } .b2 { right: -10%; }
   .badge { padding: 9px 12px; font-size: 11px; }
   .badge b { font-size: 24px; }
