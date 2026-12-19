@@ -65,7 +65,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--tan); outline-o
 }
 .nav.scrolled { background: #141210f2; padding-block: 10px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-family: var(--serif); font-size: 21px; line-height: 1.1; }
-.brand small { display: block; font-family: var(--sans); font-size: 11px; color: var(--pale); }
+.brand small { display: block; font-family: var(--sans); font-size: 11px; color: var(--tan); }
 .brand-mark { display: block; flex: none; width: 40px; height: 40px; border: 1.5px solid rgba(255,255,255,.6); border-radius: 50%; overflow: hidden; }
 .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .nav nav { display: flex; align-items: center; gap: 28px; }
