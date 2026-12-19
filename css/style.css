@@ -91,7 +91,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--tan); outline-o
 .portrait { width: 100%; height: auto; display: block; }
 .hv-base { width: 100%; border-top: 1px solid rgba(255,255,255,.35); margin-top: 6px; padding-top: 12px; text-align: center; font-size: 12px; letter-spacing: .12em; color: #bdbdbd; }
 .hero .kicker { color: #d9d9d9; letter-spacing: .02em; }
-.hero h1 { font-size: clamp(44px, 6vw, 80px); max-width: 12ch; text-shadow: 0 2px 24px #000a; }
+.hero h1 { font-size: clamp(44px, 6vw, 80px); max-width: 15ch; text-shadow: 0 2px 24px #000a; }
 .hero h1 .script { color: #fff; font-size: 1.25em; }
 .hero .lead { color: #d0d0d0; max-width: 42ch; }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
