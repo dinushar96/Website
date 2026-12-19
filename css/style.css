@@ -323,3 +323,9 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
 .cta-wa a.wa svg { width: 20px; height: 20px; }
 .cta-wa a.wa { width: 48px; height: 48px; min-height: 0; padding: 0; justify-content: center; border-radius: 50%; }
 .cta-wa a.wa svg { width: 24px; height: 24px; }
+
+/* 22. About without video: quote + text */
+.about-grid { grid-template-columns: minmax(0, .9fr) minmax(0, 1.3fr); }
+.about-grid > div { border-left: 1px solid rgba(255,255,255,.12); padding-left: clamp(28px, 4vw, 56px); }
+@media (max-width: 1000px) { .about-grid { grid-template-columns: minmax(0, 1fr); } .about-grid > div { border-left: 0; padding-left: 0; } }
+.about .kicker { color: #f15000; }
