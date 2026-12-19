@@ -5,9 +5,9 @@
   // 1. FEATURES – the 4 short points under the big photo
   //    "icon" is a small SVG drawing (path data)
   const features = [
-    { title: "5+ years experience", text: "Video, motion and design work since 2020.",
+    { title: "7+ years experience", text: "Video, AI, design and motion work since 2018.",
       icon: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>' },
-    { title: "A small creative team", text: "Trusted friends help on bigger projects.",
+    { title: "A team of 3 creatives", text: "Three skilled minds, one clear vision for your brand.",
       icon: '<circle cx="9" cy="9" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 19c1-3.5 3.5-5 6-5s5 1.5 6 5M15 15c2.5 0 4.5 1.3 5.5 4"/>' },
     { title: "Video to AI", text: "Editing, design, content, AI and automation.",
       icon: '<rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/>' },
