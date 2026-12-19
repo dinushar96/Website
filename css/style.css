@@ -303,3 +303,21 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
 .cta-wa-label { font-size: 13px; font-weight: 600; color: var(--soft); margin-right: 4px; }
 .cta-wa a { display: inline-flex; align-items: center; gap: 9px; padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(37,211,102,.45); background: rgba(37,211,102,.08); color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 500; white-space: nowrap; transition: background .2s; }
 .cta-wa a:hover { background: rgba(37,211,102,.18); }
+
+/* 21. Contact band – dark glass, same look as the rest */
+.cta { background: #0f0e0d; color: #fff; position: relative; overflow: hidden; border-top: 1px solid rgba(255,255,255,.06); padding-block: clamp(48px, 6vw, 72px); }
+.cta::before { content: ""; position: absolute; width: 560px; height: 560px; left: -200px; bottom: -300px; border-radius: 50%; background: radial-gradient(circle, rgba(241,80,0,.22), transparent 65%); pointer-events: none; }
+.cta .wrap { position: relative; }
+.cta-grid { background: linear-gradient(160deg, rgba(255,255,255,.07), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.12); box-shadow: inset 0 1px 0 rgba(255,255,255,.12); border-radius: 26px; padding: clamp(24px, 3vw, 40px); }
+.cta-icon { background: rgba(241,80,0,.12); border: 1.5px solid rgba(241,80,0,.5); color: #f15000; }
+.cta h2 { color: #fff; }
+.cta h2 .script { font-size: 1.15em; }
+.cta p { color: var(--pale); border-left-color: rgba(255,255,255,.14); }
+.cta .mail { color: #fff; }
+.btn.cta-mail { background: rgba(241,80,0,.85); color: #fff; border: 1px solid rgba(255,255,255,.25); box-shadow: inset 0 1px 0 rgba(255,255,255,.28), 0 8px 24px rgba(241,80,0,.25); }
+.btn.cta-mail:hover { background: rgba(214,70,0,.95); color: #fff; }
+.cta-wa { border-top: 1px solid rgba(255,255,255,.1); padding-top: 22px; gap: 10px 12px; }
+.cta-wa-label { color: var(--pale); font-weight: 500; }
+.cta-wa a.wa { min-height: 44px; padding: 9px 18px; color: #fff; font-weight: 500; letter-spacing: .02em; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.16); box-shadow: inset 0 1px 0 rgba(255,255,255,.14); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.cta-wa a.wa:hover { background: rgba(37,211,102,.14); border-color: rgba(37,211,102,.55); }
+.cta-wa a.wa svg { width: 20px; height: 20px; }
