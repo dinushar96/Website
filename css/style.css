@@ -329,3 +329,8 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
 .about-grid > div { border-left: 1px solid rgba(255,255,255,.12); padding-left: clamp(28px, 4vw, 56px); }
 @media (max-width: 1000px) { .about-grid { grid-template-columns: minmax(0, 1fr); } .about-grid > div { border-left: 0; padding-left: 0; } }
 .about .kicker { color: #f15000; }
+.about-grid { grid-template-columns: minmax(0, 1fr); max-width: 820px; }
+.about-grid > div { border-left: 0; padding-left: 0; }
+.about-grid { text-align: center; }
+.about-grid p { margin-inline: auto; }
+.about .facts { justify-content: center; }
