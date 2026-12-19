@@ -290,3 +290,5 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
 .services .section-head { margin-bottom: 24px; }
 .services .kicker { margin-bottom: 6px; }
 .services h2 { margin-bottom: 0; }
+.services { padding-top: clamp(20px, 2.5vw, 32px); }
+.upwork { padding-bottom: clamp(40px, 5vw, 60px); }
