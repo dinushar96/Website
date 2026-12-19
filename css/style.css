@@ -335,3 +335,4 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
 .about-grid p { margin-inline: auto; }
 .about .facts { justify-content: center; }
 .about .hl { color: #fff; font-weight: 600; }
+.facts b { font-variant-numeric: lining-nums; }
