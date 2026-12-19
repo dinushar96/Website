@@ -192,3 +192,6 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
   .hero::after { background: linear-gradient(0deg, #0c0c0c 38%, #0c0c0c00 64%), linear-gradient(180deg, #0009 0%, transparent 14%); }
   .hero-credit { display: none; }
 }
+
+/* About video: smaller and black & white */
+.about video { max-width: 300px; margin-inline: auto; filter: grayscale(1) contrast(1.1); }
