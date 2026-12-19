@@ -17,15 +17,24 @@
 
   // 2. SERVICES – each tall card: picture, title, short text
   const services = [
-    { title: "Video & Motion", text: "Edits and animation that keep people watching.",
-      tags: ["Reels & Shorts", "YouTube", "Ads", "Logo animation", "Titles", "Explainers"],
-      icon: '<rect x="2.5" y="5" width="14" height="14" rx="2.5"/><path d="m16.5 10 5-3v10l-5-3"/><path d="M7.5 9.5v5l4-2.5z"/>' },
-    { title: "Design & Branding", text: "A clean, strong look for your brand everywhere.",
+    { title: "Short-Form Video Editing", text: "Scroll-stopping edits with clean captions.",
+      tags: ["Reels", "Shorts", "TikTok", "YouTube"],
+      icon: '<rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 9.5v5l4-2.5z"/>' },
+    { title: "On-Location Filming", text: "Shot and edited on site, with a cinematic eye.",
+      tags: ["Hotels", "Restaurants", "Events", "Travel"],
+      icon: '<path d="M3 8.5h3.5L8.5 6h7l2 2.5H21V19H3z"/><circle cx="12" cy="13" r="3.5"/>' },
+    { title: "Motion Graphics & Video Ads", text: "Movement that makes your brand stand out.",
+      tags: ["Logo animation", "Titles", "Explainers", "Promos"],
+      icon: '<circle cx="15" cy="12" r="5.5"/><path d="M2.5 8h5M1.5 12h5M2.5 16h5"/>' },
+    { title: "Brand Design", text: "A clean, strong look for your brand everywhere.",
       tags: ["Logos", "Brand identity", "Social posts", "Thumbnails"],
       icon: '<path d="M12 3 3 21h18z"/><circle cx="12" cy="14" r="2.2"/>' },
-    { title: "AI & Social Growth", text: "Smart AI tools and content that grow your page.",
-      tags: ["AI images", "AI video", "Automation", "Content plans", "Posting"],
+    { title: "AI Content Creation", text: "Fresh AI visuals made fast for your brand.",
+      tags: ["AI images", "Product visuals", "AI video ads"],
       icon: '<path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><rect x="6.5" y="6.5" width="11" height="11" rx="2.5"/><path d="M10 14.5 12 9.5l2 5M10.7 13h2.6"/>' },
+    { title: "Websites & Automation", text: "Smart pages and tools that grow your business.",
+      tags: ["Landing pages", "AI chatbots", "Growth plans"],
+      icon: '<rect x="2.5" y="4" width="19" height="14" rx="2.5"/><path d="M2.5 8h19M8 21h8M12 18v3"/><path d="m9 12.5-1.5 1.5L9 15.5M15 12.5l1.5 1.5-1.5 1.5"/>' },
   ];
 
   // 3. Put the lists into the page
