@@ -99,7 +99,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--tan); outline-o
 .hs-row a { display: block; width: 22px; height: 22px; transition: transform .2s; }
 .hs-row a:hover, .hs-studio:hover svg { transform: translateY(-2px); }
 .hs-row svg, .hs-studio svg { width: 100%; height: 100%; display: block; transition: transform .2s; }
-.hs-studio { display: flex; align-items: center; gap: 8px; text-decoration: none; font-size: 12px; color: #fff; opacity: .9; }
+.hs-studio { display: flex; align-items: center; gap: 8px; text-decoration: none; font-size: 12px; color: #fff; padding: 8px 16px; border-radius: 999px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.22); box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 8px 24px rgba(0,0,0,.35); -webkit-backdrop-filter: blur(12px) saturate(140%); backdrop-filter: blur(12px) saturate(140%); transition: background .2s; }
+.hs-studio:hover { background: rgba(255,255,255,.18); }
 .hs-studio svg { width: 18px; height: 18px; }
 .hs-studio small { color: #bdbdbd; font-size: 11px; margin-left: 4px; }
 
