@@ -286,3 +286,7 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
 .svc p { color: var(--pale); }
 .svc li { background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.18); color: #e8e8e8; }
 .svc li::before { content: "✓"; color: #f15000; margin-right: 6px; font-weight: 700; }
+.services { padding-block: clamp(48px, 6vw, 72px); }
+.services .section-head { margin-bottom: 24px; }
+.services .kicker { margin-bottom: 6px; }
+.services h2 { margin-bottom: 0; }
