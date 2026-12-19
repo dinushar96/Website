@@ -196,7 +196,7 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
   .card:last-child { grid-column: 1 / -1; aspect-ratio: 16/10; }
   .about-grid, .studio-grid, .cta-grid, .foot-grid { grid-template-columns: minmax(0, 1fr); }
   .hero { align-items: flex-end; min-height: 100svh; padding-bottom: 60px; }
-  .hero-img { height: 60%; object-position: 72% 30%; }
+  .hero-img { height: 60%; object-position: 79% 30%; }
   .hero::after { background: linear-gradient(0deg, #0c0c0c 38%, #0c0c0c00 64%), linear-gradient(180deg, #0009 0%, transparent 14%); }
   .hero-credit { display: none; }
 }
