@@ -297,3 +297,9 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
 .svc h3 { font-size: 25px; }
 @media (max-width: 980px) { .svc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .svc-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* 20. WhatsApp numbers in contact band */
+.cta-wa { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; padding-top: 22px; border-top: 1px solid var(--line); }
+.cta-wa-label { font-size: 13px; font-weight: 600; color: var(--soft); margin-right: 4px; }
+.cta-wa a { display: inline-flex; align-items: center; gap: 9px; padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(37,211,102,.45); background: rgba(37,211,102,.08); color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 500; white-space: nowrap; transition: background .2s; }
+.cta-wa a:hover { background: rgba(37,211,102,.18); }
