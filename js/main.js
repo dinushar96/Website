@@ -17,11 +17,24 @@
 
   // 2. SERVICES – each tall card: picture, title, short text
   const services = [
-    { img: "assets/img/road.jpg", title: "Video editing", text: "Reels, Shorts, YouTube and ads" },
-    { img: "assets/img/cap.jpg", title: "Motion graphics", text: "Animated logos, titles, explainers" },
-    { img: "assets/img/design.jpg", title: "Graphic design", text: "Logos, brand identity, posts" },
-    { img: "assets/img/waterfall.jpg", title: "Filming & photography", text: "Travel, events, products, people" },
-    { img: "assets/img/train.jpg", title: "Social media & AI", text: "Content, management, marketing, automation" },
+    { title: "Video Editing", text: "Edits that hold attention from the first second to the last.",
+      tags: ["Reels & Shorts", "YouTube", "Ads"],
+      icon: '<rect x="2.5" y="5" width="14" height="14" rx="2.5"/><path d="m16.5 10 5-3v10l-5-3"/><path d="M7.5 9.5v5l4-2.5z"/>' },
+    { title: "Motion Graphics", text: "Logos, titles and ideas that move with style.",
+      tags: ["Logo animation", "Titles", "Explainers"],
+      icon: '<circle cx="15" cy="12" r="5.5"/><path d="M2.5 8h5M1.5 12h5M2.5 16h5"/>' },
+    { title: "Graphic Design", text: "A clean, strong look for your brand everywhere.",
+      tags: ["Logos", "Brand identity", "Posts"],
+      icon: '<path d="M12 3 3 21h18z"/><circle cx="12" cy="14" r="2.2"/>' },
+    { title: "AI Creative", text: "Smart AI visuals and tools that save you time.",
+      tags: ["AI images", "AI video", "Automation"],
+      icon: '<path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><rect x="6.5" y="6.5" width="11" height="11" rx="2.5"/><path d="M10 14.5 12 9.5l2 5M10.7 13h2.6"/>' },
+    { title: "Social Media Content", text: "Content plans and posts that grow your page.",
+      tags: ["Content plans", "Posting", "Growth"],
+      icon: '<path d="M4 18V9M10 18V5M16 18v-6M21 18H3"/><path d="m3.5 8 6-4 6 6 5-4"/>' },
+    { title: "Filming & Photography", text: "Real moments, captured with a cinematic eye.",
+      tags: ["Travel", "Events", "Products"],
+      icon: '<path d="M3 8.5h3.5L8.5 6h7l2 2.5H21V19H3z"/><circle cx="12" cy="13" r="3.5"/>' },
   ];
 
   // 3. Put the lists into the page
@@ -31,10 +44,15 @@
       <div><h3>${f.title}</h3><p>${f.text}</p></div>
     </div>`).join("");
 
-  document.getElementById("serviceCards").innerHTML = services.map(s => `
-    <article class="card reveal">
-      <img src="${s.img}" alt="" loading="lazy">
-      <div><h3>${s.title}</h3><p>${s.text}</p></div>
+  document.getElementById("serviceCards").innerHTML = services.map((s, i) => `
+    <article class="svc reveal">
+      <div class="svc-top">
+        <span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${s.icon}</svg></span>
+        <span class="svc-num">0${i + 1}</span>
+      </div>
+      <h3>${s.title}</h3>
+      <p>${s.text}</p>
+      <ul>${s.tags.map(t => `<li>${t}</li>`).join("")}</ul>
     </article>`).join("");
 
   document.getElementById("footServices").innerHTML = services.map(s => `<span>${s.title}</span>`).join("");
