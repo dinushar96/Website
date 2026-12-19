@@ -264,10 +264,10 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
 .svc-icon svg { width: 28px; height: 28px; }
 .svc:hover .svc-icon { background: #f15000; color: #fff; }
 .svc-num { font-family: var(--serif); font-variant-numeric: lining-nums; font-size: 34px; line-height: 1; color: #e6ded3; }
-.svc h3 { font-family: var(--serif); font-size: 26px; font-weight: 600; margin: 0 0 8px; }
+.svc h3 { font-family: var(--serif); font-size: 30px; font-weight: 600; margin: 0 0 8px; }
 .svc p { margin: 0 0 18px; color: var(--soft); font-size: 15px; line-height: 1.6; }
 .svc ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .svc li { font-size: 12px; padding: 5px 12px; border-radius: 999px; background: var(--light); color: var(--ink); border: 1px solid var(--line); }
-@media (max-width: 980px) { .svc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 980px) { .svc-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 600px) { .svc-grid { grid-template-columns: minmax(0, 1fr); } .svc { padding: 24px 22px; } }
 @media (prefers-reduced-motion: reduce) { .svc, .svc::before, .svc-icon { transition: none; } }
