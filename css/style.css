@@ -77,16 +77,16 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--tan); outline-o
   position: relative; overflow: hidden; color: #fff; background: #0c0c0c;
   min-height: min(100svh, 900px); display: flex; align-items: center; padding: 110px 0 90px;
 }
-.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 68% 50%; }
+.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
 .hero::after { /* dark fade on the left so the text is easy to read, plus soft film grain feel */
   content: ""; position: absolute; inset: 0;
-  background: linear-gradient(90deg, #0c0c0cf0 0%, #0c0c0cb3 35%, #0c0c0c40 55%, transparent 70%),
+  background: linear-gradient(90deg, #0c0c0ce6 0%, #0c0c0c99 26%, #0c0c0c33 38%, transparent 46%),
               linear-gradient(0deg, #000a 0%, transparent 30%),
               linear-gradient(180deg, #0009 0%, transparent 18%);
 }
 .hero-text { position: relative; z-index: 1; width: min(1200px, 100% - 40px); margin-inline: auto; }
 .hero .kicker { color: #d9d9d9; letter-spacing: .02em; }
-.hero h1 { font-size: clamp(44px, 6vw, 80px); max-width: 12ch; }
+.hero h1 { font-size: clamp(44px, 6vw, 80px); max-width: 12ch; text-shadow: 0 2px 24px #000a; }
 .hero h1 .script { color: #fff; font-size: 1.25em; }
 .hero .lead { color: #d0d0d0; max-width: 42ch; }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
@@ -188,7 +188,7 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
   .card:last-child { grid-column: 1 / -1; aspect-ratio: 16/10; }
   .about-grid, .studio-grid, .cta-grid, .foot-grid { grid-template-columns: minmax(0, 1fr); }
   .hero { align-items: flex-end; min-height: 100svh; padding-bottom: 60px; }
-  .hero-img { height: 60%; object-position: 70% 30%; }
+  .hero-img { height: 60%; object-position: 50% 30%; }
   .hero::after { background: linear-gradient(0deg, #0c0c0c 38%, #0c0c0c00 64%), linear-gradient(180deg, #0009 0%, transparent 14%); }
   .hero-credit { display: none; }
 }
