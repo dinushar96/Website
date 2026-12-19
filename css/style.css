@@ -220,3 +220,11 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
 .btn.dark:hover { background: rgba(0,0,0,.9); }
 .btn.outline-dark { background: rgba(20,18,16,.05); color: var(--ink); border-color: rgba(20,18,16,.25); box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 8px 22px rgba(0,0,0,.08); }
 .btn.outline-dark:hover { background: rgba(20,18,16,.12); color: var(--ink); }
+
+/* 16. Hero title – calmer hierarchy */
+.hero h1 { font-size: clamp(40px, 4.8vw, 66px); line-height: 1.08; letter-spacing: -.005em; }
+.hero h1 .script.eyebrow { display: flex; align-items: center; gap: 14px; font-size: .62em; color: #d8b48f; margin-bottom: .35em; line-height: 1; }
+.hero h1 .script.eyebrow::after { content: ""; width: 56px; height: 1px; background: currentColor; opacity: .7; }
+.hero h1 .script:not(.eyebrow) { display: inline-block; margin-top: .12em; font-size: 1.15em; }
+.hero .lead { margin-top: 26px; font-size: 16px; line-height: 1.7; }
+.hero .actions { margin-top: 34px; }
