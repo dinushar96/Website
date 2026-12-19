@@ -89,7 +89,7 @@
     const offX = (box.width - nw * scale) * pos[0];
     const offY = (box.height - nh * scale) * pos[1];
     // spot under "EST. 2020" in the photo (in image pixels)
-    const px = 1445 * (nw / 2000), py = 985 * (nh / 1125);
+    const px = 1445 * (nw / 2000), py = 975 * (nh / 1125);
     heroSocial.style.left = (box.left - hero.left + offX + px * scale) + "px";
     heroSocial.style.top = (box.top - hero.top + offY + py * scale) + "px";
   }
