@@ -11,7 +11,7 @@
       icon: '<circle cx="9" cy="9" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 19c1-3.5 3.5-5 6-5s5 1.5 6 5M15 15c2.5 0 4.5 1.3 5.5 4"/>' },
     { title: "Video to AI", text: "Editing, design, content, AI and automation.",
       icon: '<rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/>' },
-    { title: "Work online, worldwide", text: "Email me or hire me safely on Upwork.",
+    { title: "Work online, worldwide", text: "Reach me on WhatsApp, social media, email or Upwork.",
       icon: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>' },
   ];
 
