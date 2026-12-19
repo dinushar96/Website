@@ -336,3 +336,11 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
 .about .facts { justify-content: center; }
 .about .hl { color: #fff; font-weight: 600; }
 .facts b { font-variant-numeric: lining-nums; }
+/* 23. Phone polish */
+@media (max-width: 600px) {
+  .about .script.big { font-size: 32px; }
+  .about .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 16px; }
+  .svc h3 { font-size: 23px; }
+  .services h2 { font-size: 32px; }
+}
+.services h2 .script, .upwork h2 .script, .cta h2 .script { white-space: nowrap; }
