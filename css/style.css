@@ -14,7 +14,7 @@
   --ink: #1b1816;       /* dark text */
   --soft: #6f675e;      /* grey text on light */
   --pale: #cfc6ba;      /* grey text on dark */
-  --tan: #b8875e;       /* accent colour (buttons, small titles) */
+  --tan: #f15000;       /* accent colour (buttons, small titles) */
   --line: #e4ddd3;
   --serif: "Cormorant Garamond", Georgia, serif;
   --script: "Allura", cursive;
@@ -46,7 +46,7 @@ section { padding-block: clamp(64px, 9vw, 110px); }
   border-radius: 3px; text-decoration: none; font-size: 14px; font-weight: 500;
   transition: background .2s, color .2s, transform .2s;
 }
-.btn:hover { transform: translateY(-2px); background: #a5754d; }
+.btn:hover { transform: translateY(-2px); background: #d64600; }
 .btn.outline { background: transparent; border-color: #ffffffaa; }
 .btn.outline:hover { background: #fff; color: var(--ink); }
 .btn.dark { background: var(--dark); border-color: var(--dark); }
@@ -210,9 +210,9 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
   border-radius: 999px;
   -webkit-backdrop-filter: blur(12px) saturate(140%); backdrop-filter: blur(12px) saturate(140%);
   box-shadow: inset 0 1px 0 rgba(255,255,255,.3), 0 8px 24px rgba(0,0,0,.18);
-  background: rgba(184,135,94,.78); border-color: rgba(255,255,255,.3);
+  background: rgba(241,80,0,.82); border-color: rgba(255,255,255,.3);
 }
-.btn:hover { background: rgba(165,117,77,.9); }
+.btn:hover { background: rgba(214,70,0,.92); }
 .btn.light, .btn.outline { background: rgba(255,255,255,.12); color: #fff; border-color: rgba(255,255,255,.3); box-shadow: inset 0 1px 0 rgba(255,255,255,.28), 0 8px 24px rgba(0,0,0,.35); }
 .btn.light { background: rgba(255,255,255,.22); }
 .btn.light:hover, .btn.outline:hover { background: rgba(255,255,255,.3); color: #fff; }
