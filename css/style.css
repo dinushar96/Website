@@ -200,3 +200,19 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
   .hero::after { background: linear-gradient(0deg, #0c0c0c 38%, #0c0c0c00 64%), linear-gradient(180deg, #0009 0%, transparent 14%); }
   .hero-credit { display: none; }
 }
+
+/* 15. Glass buttons (all buttons share the same frosted glass look) */
+.btn {
+  border-radius: 999px;
+  -webkit-backdrop-filter: blur(12px) saturate(140%); backdrop-filter: blur(12px) saturate(140%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.3), 0 8px 24px rgba(0,0,0,.18);
+  background: rgba(184,135,94,.78); border-color: rgba(255,255,255,.3);
+}
+.btn:hover { background: rgba(165,117,77,.9); }
+.btn.light, .btn.outline { background: rgba(255,255,255,.12); color: #fff; border-color: rgba(255,255,255,.3); box-shadow: inset 0 1px 0 rgba(255,255,255,.28), 0 8px 24px rgba(0,0,0,.35); }
+.btn.light { background: rgba(255,255,255,.22); }
+.btn.light:hover, .btn.outline:hover { background: rgba(255,255,255,.3); color: #fff; }
+.btn.dark { background: rgba(20,18,16,.82); color: #fff; border-color: rgba(255,255,255,.18); }
+.btn.dark:hover { background: rgba(0,0,0,.9); }
+.btn.outline-dark { background: rgba(20,18,16,.05); color: var(--ink); border-color: rgba(20,18,16,.25); box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 8px 22px rgba(0,0,0,.08); }
+.btn.outline-dark:hover { background: rgba(20,18,16,.12); color: var(--ink); }
