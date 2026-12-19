@@ -75,26 +75,4 @@
 
   // 8. Current year in the footer
   document.getElementById("year").textContent = new Date().getFullYear();
-
-  // 9. Keep the social icons under the photo (the photo is cropped differently on each screen size)
-  const heroImg = document.querySelector(".hero-img");
-  const heroSocial = document.getElementById("heroSocial");
-  function placeSocial() {
-    if (!heroImg || !heroSocial || !heroImg.naturalWidth) return;
-    const box = heroImg.getBoundingClientRect();
-    const hero = heroImg.parentElement.getBoundingClientRect();
-    const nw = heroImg.naturalWidth, nh = heroImg.naturalHeight;
-    const scale = Math.max(box.width / nw, box.height / nh);
-    const pos = getComputedStyle(heroImg).objectPosition.split(" ").map(v => parseFloat(v) / 100);
-    const offX = (box.width - nw * scale) * pos[0];
-    const offY = (box.height - nh * scale) * pos[1];
-    // spot under "EST. 2020" in the photo (in image pixels)
-    const px = 1445 * (nw / 2000), py = 970 * (nh / 1125);
-    heroSocial.style.left = (box.left - hero.left + offX + px * scale) + "px";
-    heroSocial.style.top = (box.top - hero.top + offY + py * scale) + "px";
-  }
-  if (heroImg) {
-    heroImg.complete ? placeSocial() : heroImg.addEventListener("load", placeSocial);
-    window.addEventListener("resize", placeSocial);
-  }
 }

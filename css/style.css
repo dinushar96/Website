@@ -78,14 +78,18 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--tan); outline-o
   position: relative; overflow: hidden; color: #fff; background: #0c0c0c;
   min-height: min(100svh, 900px); display: flex; align-items: center; padding: 110px 0 90px;
 }
-.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 50%; }
+.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 75% 50%; }
 .hero::after { /* dark fade on the left so the text is easy to read, plus soft film grain feel */
   content: ""; position: absolute; inset: 0;
   background: linear-gradient(90deg, #0c0c0ce6 0%, #0c0c0c99 26%, #0c0c0c33 38%, transparent 46%),
               linear-gradient(0deg, #000a 0%, transparent 30%),
               linear-gradient(180deg, #0009 0%, transparent 18%);
 }
-.hero-text { position: relative; z-index: 1; width: min(1200px, 100% - 40px); margin-inline: auto; }
+.hero-inner { position: relative; z-index: 1; width: min(1200px, 100% - 40px); margin-inline: auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: clamp(24px, 4vw, 64px); align-items: center; }
+.hero-text { min-width: 0; }
+.hero-visual { display: flex; flex-direction: column; align-items: center; }
+.portrait { width: 100%; height: auto; display: block; }
+.hv-base { width: 100%; border-top: 1px solid rgba(255,255,255,.35); margin-top: 6px; padding-top: 12px; text-align: center; font-size: 12px; letter-spacing: .12em; color: #bdbdbd; }
 .hero .kicker { color: #d9d9d9; letter-spacing: .02em; }
 .hero h1 { font-size: clamp(44px, 6vw, 80px); max-width: 12ch; text-shadow: 0 2px 24px #000a; }
 .hero h1 .script { color: #fff; font-size: 1.25em; }
@@ -95,7 +99,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--tan); outline-o
 .btn.light:hover { background: #e6e6e6; }
 .hero-credit { position: absolute; z-index: 1; left: clamp(20px, calc((100% - 1200px) / 2), 400px); bottom: 28px; margin: 0; font-size: 11px; line-height: 1.2; color: #bdbdbd; }
 .hero-credit b { font-family: var(--serif); font-size: 26px; color: #fff; float: left; margin-right: 8px; line-height: .9; }
-.hero-social { position: absolute; z-index: 2; left: 72%; top: 88%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.hero-social { display: flex; flex-direction: column; align-items: center; gap: 10px; margin-top: 14px; }
 .hs-row { display: flex; gap: 16px; }
 .hs-row a { display: block; width: 22px; height: 22px; transition: transform .2s; }
 .hs-row a:hover, .hs-studio:hover svg { transform: translateY(-2px); }
@@ -184,9 +188,8 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
 
 /* 14. Phones */
 @media (max-width: 760px) {
-  .hero { flex-direction: column; justify-content: flex-end; align-items: stretch; }
-  .hero-social { position: relative; left: auto !important; top: auto !important; transform: none; width: min(1200px, 100% - 40px); margin: 26px auto 0; }
-  .hero-social { align-items: flex-start; }
+  .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .hero-visual { order: -1; width: min(340px, 88%); margin-inline: auto; }
   .menu-btn { display: block; }
   .nav nav {
     display: none; position: absolute; top: 64px; right: 16px; flex-direction: column; align-items: flex-start; gap: 12px;
@@ -196,9 +199,9 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .card:last-child { grid-column: 1 / -1; aspect-ratio: 16/10; }
   .about-grid, .studio-grid, .cta-grid, .foot-grid { grid-template-columns: minmax(0, 1fr); }
-  .hero { align-items: flex-end; min-height: 100svh; padding-bottom: 60px; }
-  .hero-img { height: 60%; object-position: 79% 30%; }
-  .hero::after { background: linear-gradient(0deg, #0c0c0c 38%, #0c0c0c00 64%), linear-gradient(180deg, #0009 0%, transparent 14%); }
+  .hero { align-items: flex-start; min-height: 0; padding: 96px 0 56px; }
+  .hero-img { height: 100%; object-position: 75% 30%; }
+  .hero::after { background: linear-gradient(0deg, #0c0c0c 30%, #0c0c0c00 70%), linear-gradient(180deg, #0009 0%, transparent 14%); }
   .hero-credit { display: none; }
 }
 
