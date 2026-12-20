@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop – Dinusha Dhananjaya</title>
+  <meta name="description" content="Shop by Dinusha Dhananjaya and Studio Ceylon. Presets, templates and creative packs. Coming soon.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body { background: #0f0e0d; color: #fff; }
+    .shop { min-height: 100vh; display: grid; place-items: center; position: relative; overflow: hidden; padding: 120px 20px 60px; text-align: center; }
+    .shop::before { content: ""; position: absolute; width: 700px; height: 700px; left: 50%; top: 40%; transform: translate(-50%, -50%); border-radius: 50%; background: radial-gradient(circle, rgba(255,196,0,.16), rgba(241,80,0,.10) 40%, transparent 68%); pointer-events: none; }
+    .shop-card { position: relative; max-width: 620px; padding: clamp(32px, 5vw, 56px); border-radius: 28px; background: linear-gradient(160deg, rgba(255,255,255,.07), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.12); box-shadow: inset 0 1px 0 rgba(255,255,255,.12); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+    .shop-icon { width: 76px; height: 76px; margin: 0 auto 22px; display: grid; place-items: center; border-radius: 22px; color: #ffc400; border: 1.5px solid rgba(255,196,0,.55); background: rgba(255,196,0,.1); }
+    .shop-card .kicker { color: #ffc400; }
+    .shop-card h1 { font-family: var(--serif); font-size: clamp(40px, 6vw, 60px); line-height: 1.05; margin: 0 0 16px; font-weight: 500; }
+    .shop-card h1 .script { color: #ffc400; font-size: 1.15em; white-space: nowrap; }
+    .shop-card p { color: var(--pale); margin: 0 auto 26px; }
+    .shop-tags { list-style: none; margin: 0 0 30px; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .shop-tags li { font-size: 13px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.05); color: #e8e8e8; }
+    .shop-tags li::before { content: "✦"; color: #ffc400; margin-right: 7px; }
+    .shop-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .btn.shop-btn { background: linear-gradient(135deg, rgba(255,196,0,.9), rgba(241,80,0,.9)); color: #111; border: 1px solid rgba(255,255,255,.3); font-weight: 600; }
+    .btn.shop-btn:hover { filter: brightness(1.08); color: #111; }
+  </style>
+</head>
+<body>
+  <header class="nav scrolled" id="nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><img src="assets/img/avatar.jpg" alt="" width="38" height="38"></span>
+      <span>Dinusha Dhananjaya<small>Visual Storyteller | Digital Creator</small></span>
+    </a>
+    <nav>
+      <a href="index.html" class="btn outline small">← Back to website</a>
+    </nav>
+  </header>
+
+  <main class="shop">
+    <div class="shop-card">
+      <div class="shop-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></div>
+      <p class="kicker">The Shop</p>
+      <h1>Something Good Is <span class="script">Coming.</span></h1>
+      <p>Creative tools made by me and Studio Ceylon, ready for your next project. The shop opens soon.</p>
+      <ul class="shop-tags">
+        <li>Presets &amp; LUTs</li>
+        <li>Video templates</li>
+        <li>Design packs</li>
+      </ul>
+      <div class="shop-actions">
+        <a class="btn shop-btn" href="mailto:dinusha.rupasiri@gmail.com?subject=Shop%20launch">Tell me when it opens →</a>
+        <a class="btn outline" href="index.html">Back to website</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

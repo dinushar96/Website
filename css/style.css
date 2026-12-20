@@ -344,3 +344,8 @@ footer .foot-grid a:not(.brand):hover { color: var(--tan); }
   .services h2 { font-size: 32px; }
 }
 .services h2 .script, .upwork h2 .script, .cta h2 .script { white-space: nowrap; }
+
+/* 24. Shop link in menu – gold gradient so it stands out */
+.nav a.nav-shop { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px; border: 1px solid rgba(255,196,0,.55); background: linear-gradient(135deg, rgba(255,196,0,.18), rgba(241,80,0,.18)); color: #ffc400; font-weight: 600; }
+.nav a.nav-shop:hover { background: linear-gradient(135deg, rgba(255,196,0,.32), rgba(241,80,0,.32)); color: #ffd84d; border-color: #ffc400; }
+.nav a.nav-shop.active { border-bottom-color: rgba(255,196,0,.55); }
